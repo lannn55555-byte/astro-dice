@@ -1,0 +1,13 @@
+{
+  "name": "astro-dice",
+  "displayName": "占星骰子带教官 (AstroDice)",
+  "version": "1.0.0",
+  "description": "融合古典庙旺落陷、行星喜乐宫、整宫制飞星溯源与转宫法的带教拆解派占星骰子插件，内置真随机投掷与零误差排盘引擎。",
+  "repository": "https://github.com/lannn55555-byte/astro-dice",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我解一颗占星骰子：他近期会主动联系我吗？火星 处女 5宫",
+    "我在纠结要不要接这个新offer，帮我真随机摇一颗占星骰子并带教拆解",
+    "二选一对比：帮我分别摇两组占星骰子对比方案A和方案B的利弊"
+  ]
+}
